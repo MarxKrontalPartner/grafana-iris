@@ -10,6 +10,7 @@ import { backendSrv } from 'app/core/services/backend_srv';
 import { configureStore } from 'app/store/configureStore';
 
 import {
+  findStarredKind,
   findStarredKindBySearchKind,
   getStarredKinds,
   loadStarredKinds,
@@ -61,7 +62,7 @@ describe('loadStarredKinds', () => {
   it('describes an app kind from discovery, with the kind name as label and the generic icon', async () => {
     await loadStarredKinds();
 
-    const thing = findStarredKindBySearchKind(THING);
+    const thing = findStarredKind(MOCK_STARRED_KIND_SERVED.group, MOCK_STARRED_KIND_SERVED.kind);
     expect(thing).toMatchObject({
       searchKind: THING,
       icon: 'cube',
