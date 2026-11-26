@@ -27,7 +27,6 @@ The IRIS image is built on top of a base image compiled from this fork (`iris-gr
 
 ## Build
 
-Requirements: [Docker](https://docs.docker.com/get-docker/) with at least 8 GB of memory available to Docker.
 
 The build has two steps. The official image `grafana/grafana:11.0.1` does not contain the source code changes of this fork, so Grafana has to be compiled from source first.
 
@@ -46,8 +45,6 @@ docker build -t iris:11.0.1 iris-docker/
 ### Troubleshooting
 
 - **`bingo@latest ... requires go >= 1.24.9`**: The Grafana `Dockerfile` installs the latest version of the tool [bingo](https://github.com/bwplotka/bingo), which no longer supports the Go version used by Grafana v11.0.1 (Go 1.21). Pass `--build-arg BINGO=false` to skip this step (see step 1).
-- **`pull access denied for iris-grafana-base`** in step 2: Step 1 has not been run yet, or the image tag does not match.
-- **`port is already allocated`** when starting: Port 3000 is in use. Use another host port, e.g. `-p 3001:3000`.
 
 ## Run
 
