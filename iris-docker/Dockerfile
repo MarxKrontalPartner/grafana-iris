@@ -1,4 +1,5 @@
-FROM grafana/grafana:11.0.1
+# FROM grafana/grafana:11.0.1
+FROM iris-grafana-base:11.0.1
 
 ###### Customization ########################################
 USER root

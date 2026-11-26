@@ -14,7 +14,7 @@ ENV NODE_OPTIONS=--max_old_space_size=8000
 
 WORKDIR /tmp/grafana
 
-COPY package.json yarn.lock .yarnrc.yml ./
+COPY package.json project.json nx.json yarn.lock .yarnrc.yml LICENSE ./
 COPY .yarn .yarn
 COPY packages packages
 COPY plugins-bundled plugins-bundled
@@ -58,6 +58,7 @@ COPY pkg/util/xorm/go.* pkg/util/xorm/
 COPY pkg/apiserver/go.* pkg/apiserver/
 COPY pkg/apimachinery/go.* pkg/apimachinery/
 COPY pkg/promlib/go.* pkg/promlib/
+COPY pkg/build/wire/go.* pkg/build/wire/
 
 RUN go mod download
 RUN if [[ "$BINGO" = "true" ]]; then \
