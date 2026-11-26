@@ -4,7 +4,7 @@ import React from 'react';
 import { useLocation } from 'react-router-dom';
 
 import { GrafanaTheme2, locationUtil, textUtil } from '@grafana/data';
-import { Dropdown, ToolbarButton, useStyles2 } from '@grafana/ui';
+import { Dropdown, ToolbarButton, useStyles2, LinkButton } from '@grafana/ui';
 import { config } from 'app/core/config';
 import { contextSrv } from 'app/core/core';
 import { useSelector } from 'app/types';
@@ -35,6 +35,10 @@ export const TopSearchBar = React.memo(function TopSearchBar() {
     homeUrl = textUtil.sanitizeUrl(locationUtil.getUrlForPartial(location, { forceLogin: 'true' }));
   }
 
+  // IRIS: repository link, configured in grafana.ini [iris] (empty url = hidden)
+  const githubUrl = config.irisGithubUrl ? textUtil.sanitizeUrl(config.irisGithubUrl) : '';
+  const githubLabel = config.irisGithubLabel;
+
   return (
     <div className={styles.layout}>
       <TopSearchBarSection>
@@ -49,6 +53,20 @@ export const TopSearchBar = React.memo(function TopSearchBar() {
       </TopSearchBarSection>
 
       <TopSearchBarSection align="right">
+        {githubUrl && (
+          <LinkButton
+            icon="github"
+            fill="text"
+            variant="secondary"
+            size="sm"
+            aria-label={githubLabel ? undefined : 'GitHub'}
+            href={githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {githubLabel}
+          </LinkButton>
+        )}
         <QuickAdd />
         {enrichedHelpNode && (
           <Dropdown overlay={() => <TopNavBarMenu node={enrichedHelpNode} />} placement="bottom-end">

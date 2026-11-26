@@ -71,6 +71,8 @@ export class GrafanaBootConfig implements GrafanaConfig {
   helpEnabled = false;
   profileEnabled = false;
   newsFeedEnabled = true;
+  irisGithubUrl = '';
+  irisGithubLabel = '';
   ldapEnabled = false;
   jwtHeaderName = '';
   jwtUrlLogin = false;

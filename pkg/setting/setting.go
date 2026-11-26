@@ -518,6 +518,10 @@ type Cfg struct {
 	// News Feed
 	NewsFeedEnabled bool
 
+	// IRIS: repository link in the top bar
+	IrisGithubURL   string
+	IrisGithubLabel string
+
 	// Experimental scope settings
 	ScopesListScopesURL     string
 	ScopesListDashboardsURL string
@@ -1159,6 +1163,10 @@ func (cfg *Cfg) parseINIFile(iniFile *ini.File) error {
 
 	news := iniFile.Section("news")
 	cfg.NewsFeedEnabled = news.Key("news_feed_enabled").MustBool(true)
+
+	iris := iniFile.Section("iris")
+	cfg.IrisGithubURL = valueAsString(iris, "github_url", "")
+	cfg.IrisGithubLabel = valueAsString(iris, "github_label", "")
 
 	queryHistory := iniFile.Section("query_history")
 	cfg.QueryHistoryEnabled = queryHistory.Key("enabled").MustBool(true)
