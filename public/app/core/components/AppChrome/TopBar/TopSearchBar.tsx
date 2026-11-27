@@ -35,10 +35,6 @@ export const TopSearchBar = React.memo(function TopSearchBar() {
     homeUrl = textUtil.sanitizeUrl(locationUtil.getUrlForPartial(location, { forceLogin: 'true' }));
   }
 
-  // IRIS: repository link, configured in grafana.ini [iris] (empty url = hidden)
-  const githubUrl = config.irisGithubUrl ? textUtil.sanitizeUrl(config.irisGithubUrl) : '';
-  const githubLabel = config.irisGithubLabel;
-
   return (
     <div className={styles.layout}>
       <TopSearchBarSection>
