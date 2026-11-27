@@ -1,0 +1,48 @@
+{
+    "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+    "type": "app",
+    "name": "Camoverview",
+    "id": "mkp-camoverview-app",
+    "info": {
+        "keywords": [
+            "app"
+        ],
+        "description": "",
+        "author": {
+            "name": "Mkp"
+        },
+        "autoEnabled": true,
+        "logos": {
+            "small": "img/logo.svg",
+            "large": "img/logo.svg"
+        },
+        "screenshots": [],
+        "version": "1.0.0",
+        "updated": "2026-11-03"
+    },
+    "includes": [
+        {
+            "type": "page",
+            "name": "Page One",
+            "path": "/a/mkp-camoverview-app/one",
+            "addToNav": true,
+            "defaultNav": true,
+            "autoEnabled": true
+        },
+        {
+            "type": "datasource",
+            "name": "datasource",
+            "path": "datasource/plugin.json"
+        },
+        {
+            "type": "panel",
+            "name": "Camera Panel",
+            "path": "panel/plugin.json"
+        }
+    ],
+    "dependencies": {
+        "grafanaDependency": ">=11.0.1 <12.0.0 ",
+        "plugins": []
+    },
+    "buildMode": "production"
+}

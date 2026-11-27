@@ -201,9 +201,6 @@ COPY iris-docker/img/iris_icon.svg /usr/share/grafana/public/img/grafana_icon.sv
 # Replace Email Template
 COPY iris-docker/email/ng_alert_notification.html /usr/share/grafana/public/emails/ng_alert_notification.html
 
-# Update Javascript
-# RUN find /usr/share/grafana/public/build/ -name '*.js' -exec sed -i 's|AppTitle="Grafana"|AppTitle="iris"|g' {} \; # Title shown in the browser tab
-
 # Install libstdc++
 RUN apk add --no-cache libstdc++  # Required for Remotesession with VSCode
 

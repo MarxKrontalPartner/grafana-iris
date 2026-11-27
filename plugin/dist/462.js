@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkmkp_camoverview_app=self.webpackChunkmkp_camoverview_app||[]).push([[462],{462(e,t,n){n.r(t);var a=n(959),l=n.n(a),c=n(159);const u=l().lazy(()=>n.e(600).then(n.bind(n,600)));const p=function(e){return l().createElement(c.Routes,null,l().createElement(c.Route,{path:"*",element:l().createElement(u,null)}))};n.d(t,["default",0,p])}}]);
+//# sourceMappingURL=462.js.map?_cache=f88fff60ce738c087be9

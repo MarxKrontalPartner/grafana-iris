@@ -1,0 +1,50 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+{
+  "manifestVersion": "2.0.0",
+  "signatureType": "private",
+  "signedByOrg": "bravehop2786",
+  "signedByOrgName": "bravehop2786",
+  "rootUrls": [
+    "https://iris.marxkrontal.com/",
+    "https://iris.dev.marxkrontal.com/"
+  ],
+  "plugin": "mkp-camoverview-app",
+  "version": "1.0.0",
+  "time": 1793710944397,
+  "keyId": "7e4d0c6a708866e7",
+  "files": {
+    "462.js": "70333c8f919a759c9ab60f8c6181b0b351cc47b1f05dfeac4eddff588c366c5e",
+    "462.js.map": "1de3fbe7f1054c336855ba635f41e3fa0eb6d41e93830e2c9731fd2f5d88dd61",
+    "590.js": "a88fd8bd17e2a289ed32f94b1b0f4db06800eb60f2e273e90aaa03a267dc7ebf",
+    "590.js.map": "6fa2afef2a813ca3bb47099a1455704919e98179f322719d51416024db4fc15d",
+    "600.js": "6414ef65991ef67ae1c018cca5b0179bc5c6d47826d2db9ccb4167df0d26882d",
+    "600.js.map": "abd61c3a629fa63f44e602a9b7ede6cfa171203f3851bf5b47cb176622c50afa",
+    "CHANGELOG.md": "aaa78be4710ef41d56ddab1edbd180ef9f9adfea2f293109aae925dc33a1b9b3",
+    "datasource/gpx_mediamtxauth_linux_amd64": "bd93cd939bfe9d0388cfc95140e6f3f79fb44154754daafa12e055a9ca96e62e",
+    "datasource/module.js": "7616024960365233e56a05a0391ea059fc3c748d038f47cdd2c2ac4de084991f",
+    "datasource/module.js.map": "acc757477771f91e6c58a6aaee132f0057f7a50570c6889e988f96b7409b82db",
+    "datasource/plugin.json": "cad3473ac60bb893b20482414b1799e0e776ee2ab08dfc40e55ee9348acb2c8a",
+    "go_plugin_build_manifest": "b674221b7e6d5d0e336637dfa992a0d6d1fd233866a900aa8453237b2edc1f84",
+    "img/logo.svg": "1defc6f7e585c67657bcfd8fddc599ee7dfa82f8674413f49fa274c2cd453ec6",
+    "LICENSE": "c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851",
+    "module.js": "a4d79bd9e0d38c4922af1052a0bafc6931b34cfb9df475c124a42535387ed981",
+    "module.js.map": "c79fb71ffe0af204ed058f43bf3d4540d31e485dc5c035c1dbb9de6b951b0d74",
+    "panel/module.js": "31ce6349696b9efcb9f61f956b13f4faba1c6a47ef3a979a10f1ed5cfa9fff54",
+    "panel/module.js.map": "a5b2a34268acc0b9705b2bf5939a4e2a607e045ebfe69a74347a3d8715379679",
+    "panel/plugin.json": "3cf093ea7464b3921b89980c119472ac9f3018635609bc38f22f4e1c0c0f24aa",
+    "plugin.json": "e54bc7589b0236eaa39fcfc372b58b5817deaa9a41708ddc10fa70c53919966c",
+    "README.md": "d6a48105f0ecb736195eb8eb00b83cbe4c1435ede994d7994852e1284710e767"
+  }
+}
+-----BEGIN PGP SIGNATURE-----
+
+wsA/BAETCgBtBYJq6dtgCRB+TQxqcIhm50UUAAAAAAAcACBzYWx0QG5vdGF0
+aW9ucy5vcGVucGdwanMub3JncxULORDoPU2qRQtrKwHOECOtvYZOcybsdxnc
+EThT5bsWIQTzOyW2kQdOhGNlcPN+TQxqcIhm5wAAMvYCCQHhyu6FTZ5p/W18
+Kk13udNOvCQCnNJQnuhJMLP7HnPOfMlbC4bIZv1YG/IzxwH1F6SmKfSbKLwg
+Ww+yJ6xxH3Bc0wIJAZhUu69GtMTzjDj9yJcaf4DtZ2/gkGDXImnY9nAnwrsX
+NjHFPPeyZ2SosCaL1qjtblBwlvEyyEug+ybJrWE1ktbQ
+=lPTB
+-----END PGP SIGNATURE-----
