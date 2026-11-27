@@ -53,20 +53,17 @@ export const TopSearchBar = React.memo(function TopSearchBar() {
       </TopSearchBarSection>
 
       <TopSearchBarSection align="right">
-        {githubUrl && (
           <LinkButton
             icon="github"
             fill="text"
             variant="secondary"
             size="sm"
-            aria-label={githubLabel ? undefined : 'GitHub'}
-            href={githubUrl}
+            href="https://github.com/MarxKrontalPartner/grafana-iris"
             target="_blank"
             rel="noopener noreferrer"
           >
-            {githubLabel}
+            grafana-iris
           </LinkButton>
-        )}
         <QuickAdd />
         {enrichedHelpNode && (
           <Dropdown overlay={() => <TopNavBarMenu node={enrichedHelpNode} />} placement="bottom-end">
