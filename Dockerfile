@@ -38,7 +38,10 @@ ARG COMMIT_SHA=""
 ARG BUILD_BRANCH=""
 ARG GO_BUILD_TAGS="oss"
 ARG WIRE_TAGS="oss"
-ARG BINGO="true"
+
+# bingo@latest requires Go >= 1.24.9, build image uses Go 1.21
+ARG BINGO="false"
+
 
 # This is required to allow building on arm64 due to https://github.com/golang/go/issues/22040
 RUN apk add --no-cache binutils-gold
@@ -186,6 +189,24 @@ EXPOSE 3000
 ARG RUN_SH=./packaging/docker/run.sh
 
 COPY ${RUN_SH} /run.sh
+
+####################### END of Default grafana #############################
+
+# Replace Favicon
+COPY iris-docker/img/fav32.png /usr/share/grafana/public/img
+
+# Replace Logo
+COPY iris-docker/img/iris_icon.svg /usr/share/grafana/public/img/grafana_icon.svg
+
+# Replace Email Template
+COPY iris-docker/email/ng_alert_notification.html /usr/share/grafana/public/emails/ng_alert_notification.html
+
+# Update Javascript
+# RUN find /usr/share/grafana/public/build/ -name '*.js' -exec sed -i 's|AppTitle="Grafana"|AppTitle="iris"|g' {} \; # Title shown in the browser tab
+
+# Install libstdc++
+RUN apk add --no-cache libstdc++  # Required for Remotesession with VSCode
+
 
 USER "$GF_UID"
 ENTRYPOINT [ "/run.sh" ]
